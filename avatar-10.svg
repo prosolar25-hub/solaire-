@@ -1,0 +1,38 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="50" cy="50" r="48" fill="#E8D5C4"/>
+  
+  <!-- Head -->
+  <circle cx="50" cy="35" r="18" fill="#C9986B"/>
+  
+  <!-- Hair - short and neat -->
+  <path d="M 32 22 Q 30 10 50 8 Q 70 10 68 22 L 68 32 Q 50 35 32 32 Z" fill="#1a1a1a"/>
+  
+  <!-- Face -->
+  <circle cx="50" cy="37" r="16" fill="#C9986B"/>
+  
+  <!-- Eyes -->
+  <circle cx="44" cy="34" r="2.5" fill="#1a1a1a"/>
+  <circle cx="56" cy="34" r="2.5" fill="#1a1a1a"/>
+  
+  <!-- Eyebrows - serious expression -->
+  <path d="M 40 28 L 48 28" stroke="#3E2723" stroke-width="1.5"/>
+  <path d="M 52 28 L 60 28" stroke="#3E2723" stroke-width="1.5"/>
+  
+  <!-- Nose -->
+  <polygon points="50,34 48,39 52,39" fill="#8B6339"/>
+  
+  <!-- Mouth - professional -->
+  <line x1="44" y1="42" x2="56" y2="42" stroke="#8B4513" stroke-width="1.5"/>
+  
+  <!-- Body - contractor/worker -->
+  <rect x="35" y="55" width="30" height="35" fill="#95652F" rx="3"/>
+  
+  <!-- Work shirt details -->
+  <rect x="40" y="60" width="4" height="20" fill="#654321"/>
+  <rect x="56" y="60" width="4" height="20" fill="#654321"/>
+  
+  <!-- Belt -->
+  <rect x="35" y="77" width="30" height="3" fill="#3E2723"/>
+  <circle cx="50" cy="78.5" r="2" fill="#FFD700"/>
+</svg>

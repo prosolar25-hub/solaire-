@@ -1,0 +1,39 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="50" cy="50" r="48" fill="#E8D5C4"/>
+  
+  <!-- Head -->
+  <circle cx="50" cy="35" r="18" fill="#D4A574"/>
+  
+  <!-- Hair - wavy -->
+  <path d="M 32 24 Q 30 12 50 10 Q 70 12 68 24 L 68 35 Q 50 37 32 35 Z" fill="#3E2723"/>
+  
+  <!-- Hair waves -->
+  <path d="M 35 35 Q 38 38 41 35" stroke="#3E2723" stroke-width="2" fill="none"/>
+  <path d="M 59 35 Q 62 38 65 35" stroke="#3E2723" stroke-width="2" fill="none"/>
+  
+  <!-- Face -->
+  <circle cx="50" cy="37" r="16" fill="#D4A574"/>
+  
+  <!-- Eyes -->
+  <circle cx="44" cy="34" r="2.5" fill="#1a1a1a"/>
+  <circle cx="56" cy="34" r="2.5" fill="#1a1a1a"/>
+  
+  <!-- Eyebrows - natural -->
+  <path d="M 40 29 Q 44 27 48 29" stroke="#3E2723" stroke-width="1.5" fill="none"/>
+  <path d="M 52 29 Q 56 27 60 29" stroke="#3E2723" stroke-width="1.5" fill="none"/>
+  
+  <!-- Nose -->
+  <polygon points="50,34 48,39 52,39" fill="#8B6339"/>
+  
+  <!-- Mouth - friendly -->
+  <path d="M 43 42 Q 50 44 57 42" stroke="#1a1a1a" stroke-width="1.5" fill="none"/>
+  
+  <!-- Body - casual -->
+  <rect x="35" y="55" width="30" height="35" fill="#3498DB" rx="3"/>
+  
+  <!-- Casual shirt pattern -->
+  <circle cx="45" cy="68" r="2" fill="#fff"/>
+  <circle cx="50" cy="65" r="2" fill="#fff"/>
+  <circle cx="55" cy="68" r="2" fill="#fff"/>
+</svg>

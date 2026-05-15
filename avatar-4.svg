@@ -1,0 +1,39 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="50" cy="50" r="48" fill="#E8D5C4"/>
+  
+  <!-- Head -->
+  <circle cx="50" cy="35" r="18" fill="#D4A574"/>
+  
+  <!-- Hair - curly/wavy -->
+  <path d="M 32 22 Q 30 15 35 12 Q 42 10 50 10 Q 58 10 65 12 Q 70 15 68 22 Q 65 25 60 26 Q 50 28 40 26 Q 35 25 32 22" fill="#3E2723"/>
+  
+  <!-- Hair sides -->
+  <path d="M 32 28 Q 28 35 30 45" stroke="#3E2723" stroke-width="4" fill="none"/>
+  <path d="M 68 28 Q 72 35 70 45" stroke="#3E2723" stroke-width="4" fill="none"/>
+  
+  <!-- Face -->
+  <circle cx="50" cy="37" r="16" fill="#D4A574"/>
+  
+  <!-- Eyes -->
+  <circle cx="43" cy="33" r="3" fill="#1a1a1a"/>
+  <circle cx="57" cy="33" r="3" fill="#1a1a1a"/>
+  
+  <!-- Eyebrows -->
+  <path d="M 39 28 Q 43 26 47 28" stroke="#3E2723" stroke-width="1.5" fill="none"/>
+  <path d="M 53 28 Q 57 26 61 28" stroke="#3E2723" stroke-width="1.5" fill="none"/>
+  
+  <!-- Nose -->
+  <polygon points="50,33 48,37 52,37" fill="#8B6339"/>
+  
+  <!-- Mouth - big smile -->
+  <path d="M 42 40 Q 50 44 58 40" stroke="#1a1a1a" stroke-width="2" fill="none"/>
+  <path d="M 42 40 Q 50 42 58 40" fill="#D4A574" opacity="0.3"/>
+  
+  <!-- Body -->
+  <rect x="35" y="55" width="30" height="35" fill="#27AE60" rx="3"/>
+  
+  <!-- Shirt detail -->
+  <circle cx="45" cy="65" r="2" fill="#fff"/>
+  <circle cx="55" cy="65" r="2" fill="#fff"/>
+</svg>

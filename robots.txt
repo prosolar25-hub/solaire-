@@ -1,0 +1,39 @@
+# Hamza Solar Solutions - Robots.txt
+# SEO Optimization - Tell search engines how to crawl
+
+User-agent: *
+Allow: /
+Allow: /assets/
+Allow: *.html
+Allow: *.css
+Allow: *.js
+Allow: *.jpg
+Allow: *.png
+Allow: *.svg
+Allow: *.gif
+
+Disallow: /admin/
+Disallow: /private/
+Disallow: /temp/
+Disallow: /cache/
+
+# Crawl delay
+Crawl-delay: 2
+
+# Sitemaps
+Sitemap: https://www.hamzasolar.ma/sitemap.xml
+Sitemap: https://hamzasolar.ma/sitemap.xml
+
+# Allow Google bot
+User-agent: Googlebot
+Allow: /
+
+# Allow Bing bot
+User-agent: Bingbot
+Allow: /
+
+# Allow Facebook
+User-agent: facebookexternalhit
+Allow: /
+
+# Comment: Search engines are welcome to crawl all content except admin areas

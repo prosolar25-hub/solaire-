@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Services d'installation de panneaux solaires en zones rurales au Maroc - Solutions d'énergie solaire fiables et efficaces pour maisons, cliniques de Rabat, Casablanca et régions rurales">
+    <meta name="keywords" content="énergie solaire, installation panneaux solaires, Meknès, Maroc, énergie verte, économie d'électricité">
+    <meta name="author" content="Hamza Solar Solutions">
+    <meta property="og:title" content="Solutions d'énergie solaire au Maroc - Meknès">
+    <meta property="og:description" content="Services professionnels d'installation de panneaux solaires à Meknès">
+    <meta property="og:type" content="website">
+    <title>Prosolar Maroc - Solutions Énergie Solaire | Zones Rurales Maroc</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-content">
+                <div class="logo">
+                    <img src="assets/images/logo.svg" alt="Prosolar Maroc" class="logo-img">
+                    <span class="logo-text">Prosolar Maroc</span>
+                </div>
+                <div class="nav-menu" id="navMenu">
+                    <ul class="nav-list">
+                        <li><a href="#home" class="nav-link">Accueil</a></li>
+                        <li><a href="#services" class="nav-link">Services</a></li>
+                        <li><a href="#about" class="nav-link">À propos</a></li>
+                        <li><a href="#blog" class="nav-link">Blog</a></li>
+                        <li><a href="#testimonials" class="nav-link">Avis</a></li>
+                        <li><a href="#contact" class="nav-link">Contact</a></li>
+                        <li><a href="#" class="lang-switch" onclick="toggleLanguage()">العربية</a></li>
+                    </ul>
+                </div>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Animated Banner Section -->
+    <section class="animated-banner">
+        <div class="banner-content">
+            <div class="banner-text">
+                <h2>Services d'Énergie Solaire Complets</h2>
+                <p>Des panneaux solaires aux systèmes hybrides - Solutions complètes pour tous vos besoins</p>
+            </div>
+            <div class="banner-components">
+                <div class="banner-item animate-float">
+                    <svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" class="component-icon">
+                        <rect x="30" y="40" width="140" height="80" fill="#1a1a1a" stroke="#0066CC" stroke-width="2"/>
+                        <rect x="40" y="50" width="25" height="25" fill="#0066CC" opacity="0.7"/>
+                        <rect x="75" y="50" width="25" height="25" fill="#0066CC" opacity="0.7"/>
+                        <rect x="110" y="50" width="25" height="25" fill="#0066CC" opacity="0.7"/>
+                        <rect x="40" y="85" width="25" height="25" fill="#0066CC" opacity="0.7"/>
+                        <rect x="75" y="85" width="25" height="25" fill="#0066CC" opacity="0.7"/>
+                        <rect x="110" y="85" width="25" height="25" fill="#0066CC" opacity="0.7"/>
+                    </svg>
+                    <p>Panneaux Solaires</p>
+                </div>
+                <div class="banner-item animate-float" style="animation-delay: 0.2s;">
+                    <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" class="component-icon">
+                        <rect x="80" y="80" width="40" height="60" fill="#555"/>
+                        <ellipse cx="100" cy="75" rx="20" ry="15" fill="#555"/>
+                        <ellipse cx="80" cy="95" rx="10" ry="40" fill="#fff" opacity="0.8"/>
+                        <ellipse cx="100" cy="75" rx="10" ry="35" fill="#fff" opacity="0.9"/>
+                        <ellipse cx="120" cy="95" rx="10" ry="40" fill="#fff" opacity="0.8"/>
+                    </svg>
+                    <p>Systèmes Hybrides</p>
+                </div>
+                <div class="banner-item animate-float" style="animation-delay: 0.4s;">
+                    <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" class="component-icon">
+                        <rect x="70" y="60" width="60" height="40" fill="#2C3E50" stroke="#0066CC" stroke-width="2"/>
+                        <rect x="80" y="70" width="12" height="12" fill="#0066CC" opacity="0.7"/>
+                        <rect x="100" y="70" width="12" height="12" fill="#0066CC" opacity="0.7"/>
+                        <rect x="120" y="70" width="12" height="12" fill="#0066CC" opacity="0.7"/>
+                        <line x1="100" y1="105" x2="100" y2="140" stroke="#FF0000" stroke-width="2"/>
+                        <line x1="110" y1="105" x2="110" y2="140" stroke="#000" stroke-width="2"/>
+                    </svg>
+                    <p>Onduleur Solaire</p>
+                </div>
+                <div class="banner-item animate-float" style="animation-delay: 0.6s;">
+                    <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" class="component-icon">
+                        <rect x="60" y="50" width="80" height="50" fill="#87CEEB" stroke="#0066CC" stroke-width="2"/>
+                        <rect x="80" y="110" width="40" height="50" fill="#2C3E50" stroke="#0066CC" stroke-width="2"/>
+                        <circle cx="100" cy="145" r="20" fill="#654321" stroke="#0066CC" stroke-width="2"/>
+                        <path d="M 50 145 L 80 145" stroke="#4A90E2" stroke-width="3"/>
+                        <path d="M 120 145 L 150 145" stroke="#27AE60" stroke-width="3"/>
+                    </svg>
+                    <p>Pompes Solaires</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1 class="hero-title">Solutions d'Énergie Solaire Fiables en Zones Rurales</h1>
+            <p class="hero-subtitle">Économies d'électricité et protection de l'environnement - Nos services pour zones rurales, Rabat, Casablanca et cliniques</p>
+            <div class="hero-buttons">
+                <a href="https://wa.me/212618343565" class="btn btn-primary" target="_blank">
+                    <i class="fab fa-whatsapp"></i> Contactez-nous via WhatsApp
+                </a>
+                <a href="#services" class="btn btn-secondary">Explorez nos services</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="assets/images/solar-hero.svg" alt="Installation Solaire">
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2 class="section-title">Nos Services Spécialisés</h2>
+            <p class="section-subtitle">Solutions complètes d'énergie solaire pour tous les secteurs</p>
+            
+            <div class="services-grid">
+                <!-- Service 1: Residential -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>Maisons et Installations Rurales</h3>
+                    <p>Installation de systèmes solaires de haute qualité pour maisons rurales et installations agricoles avec garantie complète et service après-vente exceptionnel.</p>
+                    <ul class="features-list">
+                        <li>✓ Évaluation gratuite des besoins</li>
+                        <li>✓ Installation professionnelle</li>
+                        <li>✓ Garantie de 10 ans</li>
+                        <li>✓ Maintenance périodique gratuite</li>
+                    </ul>
+                </div>
+
+                <!-- Service 2: Agriculture -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>Projets Agricoles</h3>
+                    <p>Solutions solaires spécialisées pour fermes et projets agricoles avec systèmes de pompage et irrigation haute performance.</p>
+                    <ul class="features-list">
+                        <li>✓ Systèmes de pompage efficaces</li>
+                        <li>✓ Économie de carburant diesel</li>
+                        <li>✓ Stockage intelligent de l'énergie</li>
+                        <li>✓ Surveillance à distance</li>
+                    </ul>
+                </div>
+
+                <!-- Service 3: Hotels -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-hotel"></i>
+                    </div>
+                    <h3>Projets Hôteliers</h3>
+                    <p>Systèmes solaires de grande envergure pour hôtels et complexes touristiques pour réduire les coûts d'exploitation.</p>
+                    <ul class="features-list">
+                        <li>✓ Systèmes haute productivité</li>
+                        <li>✓ Système de stockage par batterie</li>
+                        <li>✓ Contrôle intelligent 24/7</li>
+                        <li>✓ Maintenances minimales</li>
+                    </ul>
+                </div>
+
+                <!-- Service 4: Healthcare -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-hospital"></i>
+                    </div>
+                    <h3>Cliniques et Centres de Santé</h3>
+                    <p>Systèmes 100% fiables pour cliniques et centres de santé à Rabat, Casablanca et régions avec système de secours complet pour assurer continuité d'électricité.</p>
+                    <ul class="features-list">
+                        <li>✓ Fiabilité très élevée</li>
+                        <li>✓ Système de secours intégré</li>
+                        <li>✓ Certifications qualité internationales</li>
+                        <li>✓ Support technique 24/7</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>À Propos de Nous</h2>
+                    <p>Hamza Solutions Solaires est spécialisée dans l'installation et la maintenance de systèmes solaires de haute qualité à Meknès et au Maroc. Avec plus de 15 ans d'expérience, nous avons aidé des centaines de clients à économiser l'électricité et à investir dans l'énergie propre.</p>
+                    <p>Notre équipe d'experts garantit une installation professionnelle, une maintenance périodique et un service client exceptionnels qui dépassent vos attentes.</p>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <h3>500+</h3>
+                            <p>Installations réussies</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>15+</h3>
+                            <p>Ans d'expérience</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>98%</h3>
+                            <p>Satisfaction clients</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>2M+</h3>
+                            <p>Kilowatts installés</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="assets/images/about.svg" alt="À propos">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Components Section -->
+    <section class="components" id="components">
+        <div class="container">
+            <h2 class="section-title">Composants du Système Solaire Professionnel</h2>
+            <p class="section-subtitle">Utilisation des dernières technologies et équipements de haute qualité</p>
+            
+            <div class="components-grid">
+                <div class="component-item">
+                    <img src="assets/images/solar-panel.svg" alt="Panneaux Solaires">
+                    <h3>Panneaux Solaires</h3>
+                    <p>Panneaux haute efficacité (22,5%) avec une production de 400W. Durables et fiables pendant 25+ ans avec garantie complète.</p>
+                </div>
+                
+                <div class="component-item">
+                    <img src="assets/images/solar-inverter.svg" alt="Variateur Solaire">
+                    <h3>Variateur Solaire (Onduleur)</h3>
+                    <p>Conversion intelligente de DC à AC avec une efficacité de 98,5% et surveillance intelligente des performances 24/7.</p>
+                </div>
+                
+                <div class="component-item">
+                    <img src="assets/images/solar-pump.svg" alt="Pompes Solaires">
+                    <h3>Pompes Solaires</h3>
+                    <p>Pompes avancées de 0,5 HP avec un débit de 1500 L/h. Idéales pour l'irrigation et l'eau dans les zones rurales.</p>
+                </div>
+                
+                <div class="component-item">
+                    <img src="assets/images/wind-turbine.svg" alt="Systèmes Hybrides">
+                    <h3>Systèmes Hybrides</h3>
+                    <p>Combinaison de l'énergie solaire et éolienne pour une génération continue d'énergie même les jours nuageux et la nuit.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Economie/Savings Section -->
+    <section class="economie" id="economie">
+        <div class="container">
+            <h2 class="section-title">Économies et Retour sur Investissement</h2>
+            <p class="section-subtitle">Calculs réalistes pour réduire votre facture</p>
+            
+            <div class="economie-content">
+                <div class="economie-image">
+                    <img src="assets/images/savings-chart.svg" alt="Graphique des Économies">
+                </div>
+                <div class="economie-text">
+                    <h3>Économies Réelles avec un Retour d'Investissement Garanti</h3>
+                    <p>En installant un système solaire avec notre société, vous pouvez vous attendre à:</p>
+                    <ul class="economie-list">
+                        <li><strong>Économies Immédiates:</strong> Réduction de votre facture d'électricité de 80-95% dès le premier jour</li>
+                        <li><strong>Retour Annuel:</strong> Retour sur investissement moyen de 32% par an</li>
+                        <li><strong>Amortissement:</strong> Récupérez votre investissement complet en 5-7 ans seulement</li>
+                        <li><strong>Garantie Complète:</strong> 10 ans de garantie sur l'installation et les matériaux</li>
+                        <li><strong>Durée de Vie:</strong> 25-30 ans de performance fiable et constante</li>
+                    </ul>
+                    <p style="margin-top: 20px; font-style: italic;">En plus des économies financières, vous contribuez à la protection de l'environnement et à la réduction des émissions de CO2 de 50 tonnes par an!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Quality Section -->
+    <section class="service-quality" id="service-quality">
+        <div class="container">
+            <img src="assets/images/service-quality.svg" alt="Qualité de Service" class="full-width-image">
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section class="blog" id="blog">
+        <div class="container">
+            <h2 class="section-title">Blog et Articles</h2>
+            <p class="section-subtitle">Informations utiles sur l'énergie solaire et l'investissement intelligent</p>
+            
+            <div class="blog-grid">
+                <!-- Blog Post 1 -->
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="assets/images/blog-1.jpg" alt="Économies d'électricité">
+                        <span class="blog-category">Économies</span>
+                    </div>
+                    <div class="blog-content">
+                        <h3>Comment les panneaux solaires économisent 80% de votre facture?</h3>
+                        <p>La plupart des familles marocaines peuvent économiser plus de 80% de leur facture d'électricité annuelle en installant un système solaire moderne. Découvrez comment cela fonctionne...</p>
+                        <div class="blog-meta">
+                            <span class="blog-date">15 mai 2026</span>
+                            <span class="blog-author">Équipe Hamza</span>
+                        </div>
+                        <a href="#" class="read-more">Lire plus →</a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 2 -->
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="assets/images/blog-2.jpg" alt="Qualité des services">
+                        <span class="blog-category">Qualité</span>
+                    </div>
+                    <div class="blog-content">
+                        <h3>Importance de choisir des professionnels certifiés pour l'installation</h3>
+                        <p>Une installation professionnelle garantit que votre système fonctionnera pendant 25 ans. Apprenez les critères à rechercher lors du choix d'une équipe d'installation...</p>
+                        <div class="blog-meta">
+                            <span class="blog-date">12 mai 2026</span>
+                            <span class="blog-author">Équipe Hamza</span>
+                        </div>
+                        <a href="#" class="read-more">Lire plus →</a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 3 -->
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="assets/images/blog-3.jpg" alt="Énergie propre">
+                        <span class="blog-category">Environnement</span>
+                    </div>
+                    <div class="blog-content">
+                        <h3>L'énergie solaire et son impact positif sur l'environnement marocain</h3>
+                        <p>Investir dans l'énergie solaire n'est pas qu'une décision économique intelligente, c'est aussi une responsabilité environnementale. Découvrez comment contribuer à la protection de l'environnement...</p>
+                        <div class="blog-meta">
+                            <span class="blog-date">10 mai 2026</span>
+                            <span class="blog-author">Équipe Hamza</span>
+                        </div>
+                        <a href="#" class="read-more">Lire plus →</a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 4 -->
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="assets/images/blog-4.jpg" alt="Maintenance">
+                        <span class="blog-category">Maintenance</span>
+                    </div>
+                    <div class="blog-content">
+                        <h3>Guide complet pour l'entretien et la durabilité de vos panneaux solaires</h3>
+                        <p>L'entretien régulier prolonge la durée de vie du système et maintient son efficacité. Apprenez les meilleures pratiques pour prendre soin de votre système...</p>
+                        <div class="blog-meta">
+                            <span class="blog-date">8 mai 2026</span>
+                            <span class="blog-author">Équipe Hamza</span>
+                        </div>
+                        <a href="#" class="read-more">Lire plus →</a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 5 -->
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="assets/images/blog-5.jpg" alt="Financement">
+                        <span class="blog-category">Financement</span>
+                    </div>
+                    <div class="blog-content">
+                        <h3>Options de financement et aides gouvernementales pour l'énergie solaire</h3>
+                        <p>Il existe plusieurs options de financement et subventions gouvernementales disponibles pour les projets solaires. Apprenez comment bénéficier de ces programmes...</p>
+                        <div class="blog-meta">
+                            <span class="blog-date">5 mai 2026</span>
+                            <span class="blog-author">Équipe Hamza</span>
+                        </div>
+                        <a href="#" class="read-more">Lire plus →</a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 6 -->
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="assets/images/blog-6.jpg" alt="Technologie">
+                        <span class="blog-category">Technologie</span>
+                    </div>
+                    <div class="blog-content">
+                        <h3>Dernières technologies de stockage intelligent d'énergie solaire</h3>
+                        <p>Les systèmes de batterie modernes permettent de stocker l'énergie solaire et de l'utiliser la nuit. Découvrez les options disponibles et le retour sur investissement...</p>
+                        <div class="blog-meta">
+                            <span class="blog-date">1er mai 2026</span>
+                            <span class="blog-author">Équipe Hamza</span>
+                        </div>
+                        <a href="#" class="read-more">Lire plus →</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <h2 class="section-title">Avis de Nos Clients</h2>
+            <p class="section-subtitle">Que disent nos clients satisfaits de nos services</p>
+            
+            <div class="testimonials-grid">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"Économies fantastiques! Ma facture d'électricité a baissé de 2500 MAD à 500 MAD. L'équipe Hamza est très professionnelle et sympathique. Très satisfait de cet investissement!"</p>
+                    <div class="testimonial-author">
+                        <img src="assets/images/avatar-1.jpg" alt="Mohammed Ali">
+                        <div>
+                            <h4>Mohammed Ali</h4>
+                            <p>Propriétaire de villa - Meknès</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"Nous cherchions une solution pour réduire les coûts d'exploitation de l'hôtel, le système solaire était la solution parfaite. L'équipe est très professionnelle et le système fonctionne très efficacement."</p>
+                    <div class="testimonial-author">
+                        <img src="assets/images/avatar-2.jpg" alt="Fatima">
+                        <div>
+                            <h4>Fatima</h4>
+                            <p>Directrice d'hôtel - Meknès</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"Le service après-vente est excellent. N'importe quel problème mineur, l'équipe vient immédiatement. Garantie solide et prix très raisonnables. Je recommande vivement Hamza!"</p>
+                    <div class="testimonial-author">
+                        <img src="assets/images/avatar-3.jpg" alt="Abdelkarim">
+                        <div>
+                            <h4>Abdelkarim</h4>
+                            <p>Agriculteur - Meknès</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 4 -->
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"Investissement très judicieux. Les coûts se sont amortis en moins de 4 ans, et maintenant je profite d'électricité gratuite. Merci à l'équipe Hamza pour le professionnalisme!"</p>
+                    <div class="testimonial-author">
+                        <img src="assets/images/avatar-4.jpg" alt="Noor">
+                        <div>
+                            <h4>Noor</h4>
+                            <p>Professeur - Meknès</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 5 -->
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"Meilleure décision de ma vie! Système solaire professionnel et installation impeccable. L'équipe Hamza est incroyable, très professionnels et dédiés. Je recommande à tous!"</p>
+                    <div class="testimonial-author">
+                        <img src="assets/images/avatar-5.jpg" alt="Zayd">
+                        <div>
+                            <h4>Zayd</h4>
+                            <p>Docteur - Meknès</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 6 -->
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"Meilleure décision économique! J'ai installé le système solaire il y a 2 ans, et maintenant la plupart de nos besoins en électricité proviennent du soleil. Économies réelles et tangibles chaque mois!"</p>
+                    <div class="testimonial-author">
+                        <img src="assets/images/avatar-6.jpg" alt="Layla">
+                        <div>
+                            <h4>Layla</h4>
+                            <p>Mère de famille - Meknès</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 7 -->
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"Le système solaire a transformé notre maison! Économies réelles et tranquillité d'esprit en cas de coupure de courant. Merci à Hamza pour le excellent service et le suivi régulier!"</p>
+                    <div class="testimonial-author">
+                        <img src="assets/images/avatar-7.jpg" alt="Hassan">
+                        <div>
+                            <h4>Hassan</h4>
+                            <p>Commerçant - Meknès</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 8 -->
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"Expérience excellente du début à la fin. L'équipe est très professionnelle et l'installation est parfaite. Maintenant j'utilise l'énergie solaire et j'économise 70% de ma facture chaque mois!"</p>
+                    <div class="testimonial-author">
+                        <img src="assets/images/avatar-8.jpg" alt="Ismail">
+                        <div>
+                            <h4>Ismail</h4>
+                            <p>Ingénieur - Meknès</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 9 -->
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"Meilleur investissement! Le système fonctionne très efficacement et la maintenance périodique est gratuite. Je vous conseille de les contacter tout de suite avant de regretter!"</p>
+                    <div class="testimonial-author">
+                        <img src="assets/images/avatar-9.jpg" alt="Nadia">
+                        <div>
+                            <h4>Nadia</h4>
+                            <p>Directrice de clinique - Meknès</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 10 -->
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"Qualité de service très élevée! De l'évaluation gratuite jusqu'à l'installation et la maintenance, tout est professionnel. Économies réelles et tangibles dans la facture. Merci à Hamza!"</p>
+                    <div class="testimonial-author">
+                        <img src="assets/images/avatar-10.jpg" alt="Rashid">
+                        <div>
+                            <h4>Rashid</h4>
+                            <p>Entrepreneur - Meknès</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section class="location" id="location">
+        <div class="container">
+            <h2 class="section-title">Notre Localisation à Meknès</h2>
+            <div class="location-content">
+                <div class="location-info">
+                    <h3>Notre Adresse</h3>
+                    <p><strong>Ville:</strong> Meknès, Maroc</p>
+                    <p><strong>Téléphone:</strong> <a href="https://wa.me/212618343565">06 18 34 35 65</a></p>
+                    <p>Email: <a href="mailto:prosolar25@gmail.com">prosolar25@gmail.com</a></p>
+                    <p><strong>Horaires:</strong> Lundi - Vendredi: 8h - 18h | Samedi: 9h - 15h</p>
+                    
+                    <div class="location-buttons">
+                        <a href="https://maps.app.goo.gl/9dSKaV7SnA978aHE8" target="_blank" class="btn btn-secondary">
+                            <i class="fas fa-map-marker-alt"></i> Ouvrir la carte
+                        </a>
+                        <a href="https://wa.me/212618343565" target="_blank" class="btn btn-primary">
+                            <i class="fab fa-whatsapp"></i> WhatsApp
+                        </a>
+                    </div>
+                </div>
+                <div class="location-map">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3328.7516537500507!2d-5.559999!3d33.8869!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xda7a0c0c0c0c0c0d%3A0x0!2sMeknès%2C%20Morocco!5e0!3m2!1sfr!2sma!4v1234567890" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Nous Contacter</h2>
+            <p class="section-subtitle">Renseignez-vous sur vos besoins en énergie solaire - Nous sommes là pour vous aider</p>
+            
+            <div class="contact-content">
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Nom complet *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Numéro de téléphone / WhatsApp *</label>
+                        <input type="tel" id="phone" name="phone" placeholder="06XXXXXXXX" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email">
+                    </div>
+                    <div class="form-group">
+                        <label for="service">Type de service requis *</label>
+                        <select id="service" name="service" required>
+                            <option value="">Choisir un service</option>
+                            <option value="residential">Maison / Villa</option>
+                            <option value="agricultural">Projet agricole</option>
+                            <option value="hotel">Projet hôtelier</option>
+                            <option value="health">Projet sanitaire</option>
+                            <option value="maintenance">Maintenance et inspection</option>
+                            <option value="other">Autre</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="consumption">Consommation électrique mensuelle estimée (kWh) *</label>
+                        <input type="number" id="consumption" name="consumption" placeholder="Exemple: 500" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message / Détails supplémentaires</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Parlez-nous de vos besoins..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Envoyer la Demande</button>
+                </form>
+
+                <div class="contact-info">
+                    <h3>Informations de Contact</h3>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Téléphone</h4>
+                            <a href="tel:+212618343565">06 18 34 35 65</a>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fab fa-whatsapp"></i>
+                        <div>
+                            <h4>WhatsApp</h4>
+                            <a href="https://wa.me/212618343565" target="_blank">06 18 34 35 65</a>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <a href="mailto:contact@hamzasolar.ma">contact@hamzasolar.ma</a>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Localisation</h4>
+                            <p>Meknès, Maroc</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Prosolar Maroc</h4>
+                    <p>Spécialisés dans les zones rurales - Installations et maintenance de systèmes solaires de haute qualité à Rabat, Casablanca et régions du Maroc.</p>
+                    <div>
+                        <a href="https://wa.me/212618343565" target="_blank" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                        <a href="https://www.threads.com/@prosolar244?xmt=AQG0utn49k1hVUeGtIxy9KzWygNtn5M0-uQa729stG5ZJwo" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://web.facebook.com/me/" target="_blank" title="Facebook"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Liens Rapides</h4>
+                    <ul>
+                        <li><a href="#home">Accueil</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#blog">Blog</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Installation de systèmes solaires</a></li>
+                        <li><a href="#services">Maintenance périodique</a></li>
+                        <li><a href="#services">Stockage d'énergie</a></li>
+                        <li><a href="#services">Consultation technique</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Informations</h4>
+                    <ul>
+                        <li><a href="#">Politique de Confidentialité</a></li>
+                        <li><a href="#">Conditions de Service</a></li>
+                        <li><a href="#">Certifications</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Prosolar Maroc - Tous droits réservés | Rabat - Casablanca - Régions Rurales</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/212618343565" class="whatsapp-btn" target="_blank" title="Contactez-nous via WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

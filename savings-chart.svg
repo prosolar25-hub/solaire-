@@ -1,0 +1,68 @@
+<svg viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="600" height="400" fill="#F8F9FA"/>
+  
+  <!-- Title area -->
+  <text x="300" y="30" font-family="Arial" font-size="24" fill="#0066CC" text-anchor="middle" font-weight="bold">
+    Économies Mensuelles Estimées
+  </text>
+  
+  <!-- Month columns with savings data -->
+  <g id="savings-chart">
+    <!-- Month 1 -->
+    <rect x="50" y="150" width="70" height="200" fill="#E8F4F8" stroke="#0066CC" stroke-width="2"/>
+    <rect x="50" y="220" width="70" height="130" fill="#0066CC" opacity="0.8"/>
+    <text x="85" y="370" font-family="Arial" font-size="12" fill="#333" text-anchor="middle" font-weight="bold">Mois 1</text>
+    <text x="85" y="195" font-family="Arial" font-size="14" fill="#0066CC" text-anchor="middle" font-weight="bold">1,500 DH</text>
+    
+    <!-- Month 2 -->
+    <rect x="140" y="150" width="70" height="200" fill="#E8F4F8" stroke="#0066CC" stroke-width="2"/>
+    <rect x="140" y="210" width="70" height="140" fill="#0066CC" opacity="0.8"/>
+    <text x="175" y="370" font-family="Arial" font-size="12" fill="#333" text-anchor="middle" font-weight="bold">Mois 2</text>
+    <text x="175" y="185" font-family="Arial" font-size="14" fill="#0066CC" text-anchor="middle" font-weight="bold">1,600 DH</text>
+    
+    <!-- Month 3 -->
+    <rect x="230" y="150" width="70" height="200" fill="#E8F4F8" stroke="#0066CC" stroke-width="2"/>
+    <rect x="230" y="195" width="70" height="155" fill="#0066CC" opacity="0.8"/>
+    <text x="265" y="370" font-family="Arial" font-size="12" fill="#333" text-anchor="middle" font-weight="bold">Mois 3</text>
+    <text x="265" y="170" font-family="Arial" font-size="14" fill="#0066CC" text-anchor="middle" font-weight="bold">1,750 DH</text>
+    
+    <!-- Month 4 -->
+    <rect x="320" y="150" width="70" height="200" fill="#E8F4F8" stroke="#0066CC" stroke-width="2"/>
+    <rect x="320" y="180" width="70" height="170" fill="#0066CC" opacity="0.8"/>
+    <text x="355" y="370" font-family="Arial" font-size="12" fill="#333" text-anchor="middle" font-weight="bold">Mois 4</text>
+    <text x="355" y="155" font-family="Arial" font-size="14" fill="#0066CC" text-anchor="middle" font-weight="bold">1,850 DH</text>
+    
+    <!-- Month 5 -->
+    <rect x="410" y="150" width="70" height="200" fill="#E8F4F8" stroke="#0066CC" stroke-width="2"/>
+    <rect x="410" y="165" width="70" height="185" fill="#0066CC" opacity="0.8"/>
+    <text x="445" y="370" font-family="Arial" font-size="12" fill="#333" text-anchor="middle" font-weight="bold">Mois 5</text>
+    <text x="445" y="140" font-family="Arial" font-size="14" fill="#0066CC" text-anchor="middle" font-weight="bold">2,000 DH</text>
+    
+    <!-- Month 6 -->
+    <rect x="500" y="150" width="70" height="200" fill="#E8F4F8" stroke="#0066CC" stroke-width="2"/>
+    <rect x="500" y="150" width="70" height="200" fill="#0066CC" opacity="0.8"/>
+    <text x="535" y="370" font-family="Arial" font-size="12" fill="#333" text-anchor="middle" font-weight="bold">Mois 6</text>
+    <text x="535" y="125" font-family="Arial" font-size="14" fill="#0066CC" text-anchor="middle" font-weight="bold">2,150 DH</text>
+  </g>
+  
+  <!-- Statistics box -->
+  <g id="stats">
+    <rect x="50" y="50" width="500" height="70" fill="#0066CC" opacity="0.1" stroke="#0066CC" stroke-width="2" rx="5"/>
+    
+    <rect x="70" y="60" width="140" height="50" fill="#fff" stroke="#0066CC" stroke-width="1" rx="3"/>
+    <text x="140" y="78" font-family="Arial" font-size="12" fill="#0066CC" text-anchor="middle" font-weight="bold">Économies totales</text>
+    <text x="140" y="100" font-family="Arial" font-size="16" fill="#27AE60" text-anchor="middle" font-weight="bold">10,850 DH</text>
+    
+    <rect x="230" y="60" width="140" height="50" fill="#fff" stroke="#0066CC" stroke-width="1" rx="3"/>
+    <text x="300" y="78" font-family="Arial" font-size="12" fill="#0066CC" text-anchor="middle" font-weight="bold">ROI moyen</text>
+    <text x="300" y="100" font-family="Arial" font-size="16" fill="#27AE60" text-anchor="middle" font-weight="bold">32% / an</text>
+    
+    <rect x="390" y="60" width="140" height="50" fill="#fff" stroke="#0066CC" stroke-width="1" rx="3"/>
+    <text x="460" y="78" font-family="Arial" font-size="12" fill="#0066CC" text-anchor="middle" font-weight="bold">Amortissement</text>
+    <text x="460" y="100" font-family="Arial" font-size="16" fill="#27AE60" text-anchor="middle" font-weight="bold">5-7 ans</text>
+  </g>
+  
+  <!-- Legend -->
+  <text x="50" y="395" font-family="Arial" font-size="10" fill="#666">* Estimation basée sur une consommation moyenne de 500 kWh/mois à 3,50 DH/kWh</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="50" cy="50" r="48" fill="#E8D5C4"/>
+  
+  <!-- Head -->
+  <circle cx="50" cy="35" r="18" fill="#DEB887"/>
+  
+  <!-- Hair - long and flowing -->
+  <path d="M 32 28 Q 28 20 50 15 Q 72 20 68 28" fill="#2C1810"/>
+  <path d="M 35 38 Q 33 50 40 55" stroke="#2C1810" stroke-width="3" fill="none"/>
+  <path d="M 65 38 Q 67 50 60 55" stroke="#2C1810" stroke-width="3" fill="none"/>
+  
+  <!-- Face -->
+  <circle cx="50" cy="37" r="16" fill="#DEB887"/>
+  
+  <!-- Eyes -->
+  <circle cx="43" cy="33" r="2.5" fill="#1a1a1a"/>
+  <circle cx="57" cy="33" r="2.5" fill="#1a1a1a"/>
+  
+  <!-- Eye shine -->
+  <circle cx="44" cy="32" r="1" fill="#fff"/>
+  <circle cx="58" cy="32" r="1" fill="#fff"/>
+  
+  <!-- Eyelashes -->
+  <line x1="41" y1="31" x2="40" y2="28" stroke="#1a1a1a" stroke-width="0.5"/>
+  <line x1="59" y1="31" x2="60" y2="28" stroke="#1a1a1a" stroke-width="0.5"/>
+  
+  <!-- Nose -->
+  <line x1="50" y1="34" x2="50" y2="40" stroke="#8B6339" stroke-width="1"/>
+  
+  <!-- Mouth - happy -->
+  <path d="M 43 42 Q 50 45 57 42" stroke="#8B4513" stroke-width="1.5" fill="none"/>
+  
+  <!-- Body - clinic director -->
+  <rect x="35" y="55" width="30" height="35" fill="#16A085" rx="3"/>
+  
+  <!-- Professional badge -->
+  <circle cx="50" cy="65" r="4" fill="#FFD700" stroke="#0066CC" stroke-width="1"/>
+  <text x="50" y="68" font-family="Arial" font-size="6" fill="#0066CC" text-anchor="middle" font-weight="bold">MD</text>
+</svg>

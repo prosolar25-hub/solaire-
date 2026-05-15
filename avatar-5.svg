@@ -1,0 +1,41 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="50" cy="50" r="48" fill="#E8D5C4"/>
+  
+  <!-- Head -->
+  <circle cx="50" cy="35" r="18" fill="#DEB887"/>
+  
+  <!-- Hair - short and styled -->
+  <path d="M 32 22 Q 30 12 50 10 Q 70 12 68 22" fill="#2C1810"/>
+  <path d="M 32 22 Q 35 30 38 35" stroke="#2C1810" stroke-width="3" fill="none"/>
+  <path d="M 68 22 Q 65 30 62 35" stroke="#2C1810" stroke-width="3" fill="none"/>
+  
+  <!-- Face -->
+  <circle cx="50" cy="37" r="16" fill="#DEB887"/>
+  
+  <!-- Eyes -->
+  <circle cx="44" cy="34" r="2.5" fill="#1a1a1a"/>
+  <circle cx="56" cy="34" r="2.5" fill="#1a1a1a"/>
+  
+  <!-- Eye shine -->
+  <circle cx="45" cy="33" r="1" fill="#fff"/>
+  <circle cx="57" cy="33" r="1" fill="#fff"/>
+  
+  <!-- Nose -->
+  <line x1="50" y1="34" x2="50" y2="40" stroke="#8B6339" stroke-width="1"/>
+  
+  <!-- Mouth - neutral -->
+  <path d="M 44 42 L 56 42" stroke="#1a1a1a" stroke-width="1.5"/>
+  
+  <!-- Body - doctor/professional -->
+  <rect x="35" y="55" width="30" height="35" fill="#FFFFFF" stroke="#0066CC" stroke-width="2" rx="3"/>
+  
+  <!-- Stethoscope -->
+  <path d="M 42 62 Q 50 68 58 62" stroke="#0066CC" stroke-width="2" fill="none"/>
+  <circle cx="42" cy="62" r="2" fill="#0066CC"/>
+  <circle cx="58" cy="62" r="2" fill="#0066CC"/>
+  
+  <!-- Doctor symbol -->
+  <rect x="48" y="75" width="4" height="12" fill="#0066CC"/>
+  <rect x="44" y="79" width="12" height="4" fill="#0066CC"/>
+</svg>

@@ -1,0 +1,97 @@
+<svg viewBox="0 0 1200 600" xmlns="http://www.w3.org/2000/svg">
+  <!-- Sky gradient effect with background -->
+  <defs>
+    <linearGradient id="skyGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#87CEEB;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E0F6FF;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <rect width="1200" height="600" fill="url(#skyGradient)"/>
+  
+  <!-- Sun -->
+  <circle cx="100" cy="80" r="40" fill="#FFD700"/>
+  
+  <!-- Clinic building -->
+  <rect x="200" y="250" width="400" height="280" fill="#F5F5F5" stroke="#0066CC" stroke-width="3"/>
+  
+  <!-- Roof -->
+  <polygon points="200,250 400,150 600,250" fill="#E74C3C"/>
+  
+  <!-- Door -->
+  <rect x="350" y="380" width="100" height="150" fill="#2C3E50"/>
+  <circle cx="445" cy="455" r="8" fill="#FFD700"/>
+  
+  <!-- Windows (top row) -->
+  <rect x="250" y="280" width="50" height="50" fill="#87CEEB" stroke="#000" stroke-width="2"/>
+  <line x1="275" y1="280" x2="275" y2="330" stroke="#000" stroke-width="1"/>
+  <line x1="250" y1="305" x2="300" y2="305" stroke="#000" stroke-width="1"/>
+
+  <rect x="350" y="280" width="50" height="50" fill="#87CEEB" stroke="#000" stroke-width="2"/>
+  <line x1="375" y1="280" x2="375" y2="330" stroke="#000" stroke-width="1"/>
+  <line x1="350" y1="305" x2="400" y2="305" stroke="#000" stroke-width="1"/>
+
+  <rect x="450" y="280" width="50" height="50" fill="#87CEEB" stroke="#000" stroke-width="2"/>
+  <line x1="475" y1="280" x2="475" y2="330" stroke="#000" stroke-width="1"/>
+  <line x1="450" y1="305" x2="500" y2="305" stroke="#000" stroke-width="1"/>
+  
+  <!-- Solar panels on roof -->
+  <g id="roof-panels">
+    <!-- Large panel array -->
+    <rect x="250" y="160" width="120" height="60" fill="#1a1a1a" opacity="0.85" stroke="#0066CC" stroke-width="2"/>
+    <rect x="260" y="170" width="15" height="15" fill="#0066CC" opacity="0.3"/>
+    <rect x="280" y="170" width="15" height="15" fill="#0066CC" opacity="0.3"/>
+    <rect x="300" y="170" width="15" height="15" fill="#0066CC" opacity="0.3"/>
+    <rect x="320" y="170" width="15" height="15" fill="#0066CC" opacity="0.3"/>
+    <rect x="340" y="170" width="15" height="15" fill="#0066CC" opacity="0.3"/>
+    
+    <rect x="260" y="192" width="15" height="15" fill="#0066CC" opacity="0.3"/>
+    <rect x="280" y="192" width="15" height="15" fill="#0066CC" opacity="0.3"/>
+    <rect x="300" y="192" width="15" height="15" fill="#0066CC" opacity="0.3"/>
+    <rect x="320" y="192" width="15" height="15" fill="#0066CC" opacity="0.3"/>
+    <rect x="340" y="192" width="15" height="15" fill="#0066CC" opacity="0.3"/>
+  </g>
+  
+  <!-- Support structure -->
+  <line x1="250" y1="220" x2="250" y2="250" stroke="#696969" stroke-width="3"/>
+  <line x1="370" y1="220" x2="370" y2="250" stroke="#696969" stroke-width="3"/>
+  
+  <!-- Ground -->
+  <rect x="0" y="530" width="1200" height="70" fill="#8B7355"/>
+  
+  <!-- Grass -->
+  <rect x="0" y="480" width="1200" height="50" fill="#228B22"/>
+  
+  <!-- People (medical team) -->
+  <!-- Person 1 -->
+  <circle cx="750" cy="420" r="15" fill="#F4A460"/>
+  <rect x="738" y="440" width="24" height="35" fill="#2C3E50"/>
+  <rect x="730" y="445" width="10" height="30" fill="#F4A460"/>
+  <rect x="748" y="445" width="10" height="30" fill="#F4A460"/>
+  <rect x="730" y="475" width="9" height="25" fill="#1a1a1a"/>
+  <rect x="748" y="475" width="9" height="25" fill="#1a1a1a"/>
+  
+  <!-- Person 2 -->
+  <circle cx="820" cy="425" r="15" fill="#DEB887"/>
+  <rect x="808" y="445" width="24" height="35" fill="#2C3E50"/>
+  <rect x="800" y="450" width="10" height="30" fill="#DEB887"/>
+  <rect x="818" y="450" width="10" height="30" fill="#DEB887"/>
+  <rect x="800" y="480" width="9" height="25" fill="#1a1a1a"/>
+  <rect x="818" y="480" width="9" height="25" fill="#1a1a1a"/>
+  
+  <!-- Person 3 -->
+  <circle cx="890" cy="420" r="15" fill="#F4A460"/>
+  <rect x="878" y="440" width="24" height="35" fill="#2C3E50"/>
+  <rect x="870" y="445" width="10" height="30" fill="#F4A460"/>
+  <rect x="888" y="445" width="10" height="30" fill="#F4A460"/>
+  <rect x="870" y="475" width="9" height="25" fill="#1a1a1a"/>
+  <rect x="888" y="475" width="9" height="25" fill="#1a1a1a"/>
+  
+  <!-- Text -->
+  <text x="50" y="550" font-family="Arial" font-size="24" font-weight="bold" fill="#0066CC">
+    نظام شمسي عالي الموثوقية للعيادات
+  </text>
+  <text x="50" y="580" font-family="Arial" font-size="16" fill="#333">
+    ضمان كهرباء مستمرة 24/7 - نظام احتياطي مدمج - دعم فني دائم
+  </text>
+</svg>

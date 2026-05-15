@@ -1,0 +1,17 @@
+<svg viewBox="0 0 200 80" xmlns="http://www.w3.org/2000/svg">
+    <!-- Sun/Solar panel icon -->
+    <circle cx="40" cy="40" r="20" fill="#0066CC"/>
+    <line x1="40" y1="12" x2="40" y2="2" stroke="#0066CC" stroke-width="3" stroke-linecap="round"/>
+    <line x1="40" y1="78" x2="40" y2="68" stroke="#0066CC" stroke-width="3" stroke-linecap="round"/>
+    <line x1="68" y1="40" x2="78" y2="40" stroke="#0066CC" stroke-width="3" stroke-linecap="round"/>
+    <line x1="12" y1="40" x2="2" y2="40" stroke="#0066CC" stroke-width="3" stroke-linecap="round"/>
+    
+    <!-- Solar panel rays -->
+    <rect x="35" y="50" width="10" height="20" fill="#FFFFFF" opacity="0.9"/>
+    <rect x="47" y="50" width="10" height="20" fill="#FFFFFF" opacity="0.9"/>
+    
+    <!-- Text -->
+    <text x="100" y="50" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#0066CC">
+        PROSOLAR
+    </text>
+</svg>

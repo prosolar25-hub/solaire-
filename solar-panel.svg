@@ -1,0 +1,58 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Sky -->
+  <rect width="400" height="300" fill="#87CEEB"/>
+  
+  <!-- Sun -->
+  <circle cx="50" cy="50" r="30" fill="#FFD700"/>
+  
+  <!-- Ground -->
+  <rect y="250" width="400" height="50" fill="#8B7355"/>
+  
+  <!-- Solar Panel - professional installation -->
+  <g id="solar-panel">
+    <!-- Main frame -->
+    <rect x="50" y="100" width="300" height="150" fill="#1a1a1a" stroke="#0066CC" stroke-width="3"/>
+    
+    <!-- Panel cells - grid -->
+    <g id="cells">
+      <!-- Row 1 -->
+      <rect x="60" y="110" width="30" height="30" fill="#0066CC" opacity="0.7" stroke="#1a1a1a" stroke-width="1"/>
+      <rect x="100" y="110" width="30" height="30" fill="#0066CC" opacity="0.7" stroke="#1a1a1a" stroke-width="1"/>
+      <rect x="140" y="110" width="30" height="30" fill="#0066CC" opacity="0.7" stroke="#1a1a1a" stroke-width="1"/>
+      <rect x="180" y="110" width="30" height="30" fill="#0066CC" opacity="0.7" stroke="#1a1a1a" stroke-width="1"/>
+      <rect x="220" y="110" width="30" height="30" fill="#0066CC" opacity="0.7" stroke="#1a1a1a" stroke-width="1"/>
+      <rect x="260" y="110" width="30" height="30" fill="#0066CC" opacity="0.7" stroke="#1a1a1a" stroke-width="1"/>
+      
+      <!-- Row 2 -->
+      <rect x="60" y="150" width="30" height="30" fill="#0066CC" opacity="0.7" stroke="#1a1a1a" stroke-width="1"/>
+      <rect x="100" y="150" width="30" height="30" fill="#0066CC" opacity="0.7" stroke="#1a1a1a" stroke-width="1"/>
+      <rect x="140" y="150" width="30" height="30" fill="#0066CC" opacity="0.7" stroke="#1a1a1a" stroke-width="1"/>
+      <rect x="180" y="150" width="30" height="30" fill="#0066CC" opacity="0.7" stroke="#1a1a1a" stroke-width="1"/>
+      <rect x="220" y="150" width="30" height="30" fill="#0066CC" opacity="0.7" stroke="#1a1a1a" stroke-width="1"/>
+      <rect x="260" y="150" width="30" height="30" fill="#0066CC" opacity="0.7" stroke="#1a1a1a" stroke-width="1"/>
+      
+      <!-- Row 3 -->
+      <rect x="60" y="190" width="30" height="30" fill="#0066CC" opacity="0.7" stroke="#1a1a1a" stroke-width="1"/>
+      <rect x="100" y="190" width="30" height="30" fill="#0066CC" opacity="0.7" stroke="#1a1a1a" stroke-width="1"/>
+      <rect x="140" y="190" width="30" height="30" fill="#0066CC" opacity="0.7" stroke="#1a1a1a" stroke-width="1"/>
+      <rect x="180" y="190" width="30" height="30" fill="#0066CC" opacity="0.7" stroke="#1a1a1a" stroke-width="1"/>
+      <rect x="220" y="190" width="30" height="30" fill="#0066CC" opacity="0.7" stroke="#1a1a1a" stroke-width="1"/>
+      <rect x="260" y="190" width="30" height="30" fill="#0066CC" opacity="0.7" stroke="#1a1a1a" stroke-width="1"/>
+    </g>
+    
+    <!-- Glass reflection effect -->
+    <rect x="55" y="105" width="290" height="10" fill="#fff" opacity="0.2"/>
+    
+    <!-- Junction box -->
+    <rect x="180" y="250" width="40" height="30" fill="#654321" stroke="#000" stroke-width="1"/>
+    <text x="200" y="270" font-family="Arial" font-size="10" fill="#0066CC" text-anchor="middle" font-weight="bold">JB</text>
+  </g>
+  
+  <!-- Connection cables -->
+  <line x1="200" y1="280" x2="200" y2="320" stroke="#FF0000" stroke-width="3"/>
+  <line x1="220" y1="280" x2="220" y2="320" stroke="#000" stroke-width="3"/>
+  
+  <!-- Label -->
+  <text x="200" y="20" font-family="Arial" font-size="18" fill="#0066CC" text-anchor="middle" font-weight="bold">Panneau Solaire Haute Performance</text>
+  <text x="200" y="40" font-family="Arial" font-size="14" fill="#333" text-anchor="middle">Output: 400W | Efficiency: 22.5%</text>
+</svg>

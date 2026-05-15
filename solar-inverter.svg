@@ -1,0 +1,65 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="400" height="300" fill="#F5F5F5"/>
+  
+  <!-- Inverter Device -->
+  <g id="inverter">
+    <!-- Main body -->
+    <rect x="80" y="60" width="240" height="180" fill="#2C3E50" stroke="#0066CC" stroke-width="3" rx="5"/>
+    
+    <!-- Display screen -->
+    <rect x="100" y="80" width="160" height="80" fill="#000" stroke="#0066CC" stroke-width="2" rx="3"/>
+    
+    <!-- Screen content -->
+    <text x="115" y="100" font-family="Arial" font-size="11" fill="#0066CC" font-weight="bold">DC Input</text>
+    <text x="115" y="115" font-family="Arial" font-size="12" fill="#0066CC">520V</text>
+    
+    <text x="210" y="100" font-family="Arial" font-size="11" fill="#0066CC" font-weight="bold">AC Output</text>
+    <text x="210" y="115" font-family="Arial" font-size="12" fill="#0066CC">230V</text>
+    
+    <line x1="190" y1="90" x2="190" y2="150" stroke="#0066CC" stroke-width="1" opacity="0.5"/>
+    
+    <!-- Status LED indicators -->
+    <circle cx="110" cy="145" r="5" fill="#27AE60"/>
+    <text x="120" y="150" font-family="Arial" font-size="10" fill="#333">Opérationnel</text>
+    
+    <circle cx="240" cy="145" r="5" fill="#27AE60"/>
+    <text x="250" y="150" font-family="Arial" font-size="10" fill="#333">Connecté</text>
+    
+    <!-- Input connectors -->
+    <g id="dc-input">
+      <rect x="95" y="185" width="30" height="25" fill="#1a1a1a" stroke="#FF0000" stroke-width="2" rx="2"/>
+      <text x="110" y="203" font-family="Arial" font-size="9" fill="#FF0000" text-anchor="middle" font-weight="bold">DC +</text>
+      
+      <rect x="130" y="185" width="30" height="25" fill="#1a1a1a" stroke="#000" stroke-width="2" rx="2"/>
+      <text x="145" y="203" font-family="Arial" font-size="9" fill="#fff" text-anchor="middle" font-weight="bold">DC -</text>
+    </g>
+    
+    <!-- Output connectors -->
+    <g id="ac-output">
+      <rect x="240" y="185" width="30" height="25" fill="#1a1a1a" stroke="#000" stroke-width="2" rx="2"/>
+      <text x="255" y="203" font-family="Arial" font-size="9" fill="#fff" text-anchor="middle" font-weight="bold">L1</text>
+      
+      <rect x="275" y="185" width="30" height="25" fill="#1a1a1a" stroke="#000" stroke-width="2" rx="2"/>
+      <text x="290" y="203" font-family="Arial" font-size="9" fill="#fff" text-anchor="middle" font-weight="bold">N/E</text>
+    </g>
+    
+    <!-- Efficiency rating -->
+    <rect x="100" y="225" width="200" height="20" fill="#0066CC" rx="3"/>
+    <text x="200" y="240" font-family="Arial" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">Rendement: 98.5%</text>
+  </g>
+  
+  <!-- Cable connections showing flow -->
+  <g opacity="0.6">
+    <!-- From solar panels -->
+    <line x1="40" y1="120" x2="80" y2="120" stroke="#FFD700" stroke-width="3"/>
+    <text x="50" y="110" font-family="Arial" font-size="10" fill="#FFD700" font-weight="bold">Panneaux</text>
+    
+    <!-- To home -->
+    <line x1="320" y1="120" x2="360" y2="120" stroke="#27AE60" stroke-width="3"/>
+    <text x="335" y="110" font-family="Arial" font-size="10" fill="#27AE60" font-weight="bold">Maison</text>
+  </g>
+  
+  <!-- Title -->
+  <text x="200" y="30" font-family="Arial" font-size="18" fill="#0066CC" text-anchor="middle" font-weight="bold">Variateur Solaire Intelligent</text>
+</svg>

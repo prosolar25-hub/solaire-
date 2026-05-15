@@ -1,0 +1,34 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="50" cy="50" r="48" fill="#E8D5C4"/>
+  
+  <!-- Head -->
+  <circle cx="50" cy="35" r="18" fill="#DEB887"/>
+  
+  <!-- Hair -->
+  <path d="M 32 25 Q 32 8 50 8 Q 68 8 68 25 L 68 30 Q 50 35 32 30 Z" fill="#1a1a1a"/>
+  
+  <!-- Eyes -->
+  <circle cx="44" cy="34" r="2" fill="#1a1a1a"/>
+  <circle cx="56" cy="34" r="2" fill="#1a1a1a"/>
+  
+  <!-- Eyebrows -->
+  <path d="M 40 28 Q 44 26 48 28" stroke="#3E2723" stroke-width="1" fill="none"/>
+  <path d="M 52 28 Q 56 26 60 28" stroke="#3E2723" stroke-width="1" fill="none"/>
+  
+  <!-- Nose -->
+  <polygon points="50,32 48,36 52,36" fill="#8B6339"/>
+  
+  <!-- Mouth -->
+  <path d="M 44 40 Q 50 42 56 40" stroke="#1a1a1a" stroke-width="1.5" fill="none"/>
+  
+  <!-- Body -->
+  <rect x="35" y="55" width="30" height="35" fill="#E74C3C" rx="3"/>
+  
+  <!-- Shirt pattern -->
+  <rect x="38" y="58" width="24" height="3" fill="#C0392B" opacity="0.6"/>
+  
+  <!-- Buttons -->
+  <circle cx="50" cy="70" r="1.5" fill="#FFD700"/>
+  <circle cx="50" cy="78" r="1.5" fill="#FFD700"/>
+</svg>
